@@ -2,7 +2,7 @@
 
 I’m a data science senior at Saint Joseph’s University in Philadelphia. **I’m looking for entry-level roles in data analytics, machine learning or business automation.**
 
-As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I consolidated contact records across platforms and built workflows that routed leads to managers by location and workload.
+As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I reconciled **23,000+ contact records** across platforms and built workflows that routed leads to managers by location and workload.
 
 ## Technical skills
 
@@ -13,4 +13,4 @@ As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I consolidat
 
 ## Explore my work
 
-[**Project portfolio**](https://github.com/VladyslavBiblyi/Portfolio) · [Zapier demo](https://github.com/VladyslavBiblyi/Portfolio/tree/main/zapier-automation/) · [Tableau Public](https://public.tableau.com/app/profile/vladyslav.biblyi/vizzes) · [LinkedIn](https://www.linkedin.com/in/vlad-biblyi/)
+[**Project portfolio**](https://github.com/VladyslavBiblyi/Portfolio) · [CENTURY 21 case study](https://github.com/VladyslavBiblyi/Portfolio/tree/main/century-21/) · [Tableau Public](https://public.tableau.com/app/profile/vladyslav.biblyi/vizzes) · [LinkedIn](https://www.linkedin.com/in/vlad-biblyi/)
