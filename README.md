@@ -6,10 +6,12 @@ As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I reconciled
 
 ## Technical skills
 
-- **Languages** — Python, SQL, R, C++
+- **Languages** — Python, SQL, R, JavaScript, C++
 - **Data analysis and machine learning** — pandas, NumPy, scikit-learn, TensorFlow
 - **Visualization** — Tableau, Matplotlib, Seaborn, Plotly
-- **Automation and tools** — Zapier, Parseur, Alteryx, Excel, JMP, Git, Jupyter
+- **Automation** — Zapier, Parseur, Gemini, webhooks
+- **Analytics** — Excel, Alteryx, JMP
+- **Development** — Git, Jupyter, Google Colab
 
 ## Explore my work
 
