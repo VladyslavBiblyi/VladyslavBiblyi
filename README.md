@@ -13,4 +13,4 @@ As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I consolidat
 
 ## Explore my work
 
-[**Project portfolio**](https://github.com/VladyslavBiblyi/Portfolio) · [Tableau Public](https://public.tableau.com/app/profile/vladyslav.biblyi/vizzes) · [LinkedIn](https://www.linkedin.com/in/vlad-biblyi/)
+[**Project portfolio**](https://github.com/VladyslavBiblyi/Portfolio) · [Zapier demo](https://github.com/VladyslavBiblyi/Portfolio/tree/main/zapier-automation/) · [Tableau Public](https://public.tableau.com/app/profile/vladyslav.biblyi/vizzes) · [LinkedIn](https://www.linkedin.com/in/vlad-biblyi/)
