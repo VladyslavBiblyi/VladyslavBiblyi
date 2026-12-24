@@ -1,4 +1,4 @@
-# Hi, I’m Vladyslav Biblyi 👋
+# Hi, I’m Vlad 👋
 
 I’m a senior in data science at Saint Joseph’s University in Philadelphia. **I’m looking for entry-level roles in data engineering, analytics, machine learning, or business automation.**
 
