@@ -1,6 +1,6 @@
 # Hi, I’m Vladyslav Biblyi 👋
 
-I’m a data science senior at Saint Joseph’s University in Philadelphia. **I’m looking for entry-level roles in data analytics, machine learning or business automation.**
+I’m a senior in data science at Saint Joseph’s University in Philadelphia. **I’m looking for entry-level roles in data engineering, analytics, machine learning, or business automation.**
 
 As an AI & Business Operations Intern at CENTURY 21 Advantage Gold, I reconciled **23,000+ contact records** across platforms and built workflows that routed leads to managers by location and workload.
 
